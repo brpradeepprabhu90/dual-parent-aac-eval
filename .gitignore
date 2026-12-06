@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+pretrained_models/
+data/pairs/**/*.wav
+results/audio/
+*.pt
+*.pth
+data/_librispeech_tmp/

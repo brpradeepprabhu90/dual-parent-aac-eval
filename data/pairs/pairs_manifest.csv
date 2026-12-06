@@ -1,0 +1,6 @@
+pair_id,mother_librispeech_id,mother_sec,father_librispeech_id,father_sec
+pair_01,121,8.46,61,8.77
+pair_02,237,13.29,260,10.36
+pair_03,1221,12.44,672,14.0
+pair_04,1284,8.12,908,12.62
+pair_05,1580,8.94,1089,10.44

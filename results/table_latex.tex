@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Three-way objective ablation results across parent pairs, ages, and blend ratios.}
+\label{tab:ablation_results}
+\vspace{0.5em}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Configuration} & \textbf{WER (\%) $\downarrow$} & \textbf{$\Delta F_0$ (Hz) $\downarrow$} & \textbf{$\text{Sim}_M$ ($\alpha{=}0.5$)} & \textbf{$\text{Sim}_F$ ($\alpha{=}0.5$)} & \textbf{RTF $\downarrow$} \\
+\midrule
+Baseline A (Linear + librosa) & 0.92 & 13.4 & 0.159 & 0.020 & 1.76 \\
+Baseline B (Norm-Pres. + librosa) & 1.26 & 12.9 & 0.161 & 0.020 & 1.97 \\
+Proposed (Norm-Pres. + Praat PSOLA) & 0.45 & 2.6 & 0.332 & 0.056 & 1.79 \\
+\bottomrule
+\end{tabular}
+\end{table}
