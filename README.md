@@ -126,7 +126,8 @@ If you use this benchmark or code in your research, please cite the accompanying
   author       = {Bellikoth Ramesh, Pradeep Prabhu},
   title        = {Controllable Dual-Parent Voice Synthesis and Developmental Pediatric Acoustic Adaptation for Augmentative and Alternative Communication},
   year         = {2026},
-  publisher    = ,
-  doi          = 
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24941894},
+  url          = {https://doi.org/10.5281/zenodo.24941894}
 }
 ```
