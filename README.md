@@ -1,5 +1,9 @@
 # Dual-Parent Pediatric AAC Voice Synthesis — Reproducible Evaluation Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23580463.svg)](https://doi.org/10.5281/zenodo.24941894)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+
 Standalone evaluation benchmark for controllable dual-parent speaker embedding interpolation and developmental pediatric acoustic adaptation (ages 3–18) in Augmentative and Alternative Communication (AAC).
 
 ## Overview
